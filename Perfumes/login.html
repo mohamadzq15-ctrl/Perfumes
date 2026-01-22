@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>روائح الفخامة | تسجيل الدخول</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body class="login-body">
+    <nav class="navbar">
+      <div class="logo">Royal Scents 💎</div>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about_us.html">من نحن</a></li>
+        <li><a href="login.html" class="active">تسجيل الدخول</a></li>
+        <li><a href="support.html">الدعم الفني</a></li>
+        <li><a href="contact_us.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+
+    <div class="login-wrapper">
+      <div class="login-card">
+        <h2>مرحباً بعودتك</h2>
+        <p>سجل دخولك لتكمل رحلتك في عالم العطور</p>
+
+        <form id="loginForm">
+          <div class="input-group">
+            <input type="email" id="email" required />
+            <label>البريد الإلكتروني</label>
+          </div>
+
+          <div class="input-group">
+            <input type="password" id="password" required />
+            <label>كلمة المرور</label>
+            <i class="fas fa-eye toggle-password" id="togglePassword"></i>
+          </div>
+
+          <div class="options">
+            <label><input type="checkbox" /> تذكرني</label>
+            <a href="#">نسيت كلمة المرور؟</a>
+          </div>
+
+          <button type="submit" class="login-btn">دخول</button>
+        </form>
+
+        <div class="register-link">
+          لا تملك حساباً؟ <a href="#">أنشئ حساب جديد</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
